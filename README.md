@@ -15,7 +15,6 @@ I'm passionate about developing innovative electronics, embedded systems and int
 - 🤖 Exploring AI and Smart Automation
 - 🎯 Goal: To become a skilled Embedded Systems Engineer
 
-## 🛠️ Technical Skills
 
 ## 🛠️ Tech Stack
 
@@ -33,23 +32,6 @@ I'm passionate about developing innovative electronics, embedded systems and int
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-
-**Programming**
-- C
-- Python
-- Embedded C
-
-**Hardware & Platforms**
-- ESP32
-- STM32
-- Arduino
-- Sensors and Microcontrollers
-
-**Tools**
-- Arduino IDE
-- KiCad
-- MATLAB
 
 ## 📂 Featured Projects
 
