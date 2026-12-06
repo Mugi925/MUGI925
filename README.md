@@ -1,16 +1,49 @@
-## Hi there 👋
 
-<!--
-**Mugi925/MUGI925** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Mugendran
 
-Here are some ideas to get you started:
+### Electronics and Communication Engineering Student | Embedded Systems | IoT Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 B.E. Electronics and Communication Engineering — 2027
+
+I'm passionate about developing innovative electronics, embedded systems and intelligent IoT solutions.
+
+## 🚀 About Me
+
+- 🔭 Interested in Embedded Systems and IoT
+- 🌱 Learning Python, C and Embedded C
+- ⚡ Working with ESP32, STM32 and Arduino
+- 🤖 Exploring AI and Smart Automation
+- 🎯 Goal: To become a skilled Embedded Systems Engineer
+
+## 🛠️ Technical Skills
+
+**Programming**
+- C
+- Python
+- Embedded C
+
+**Hardware & Platforms**
+- ESP32
+- STM32
+- Arduino
+- Sensors and Microcontrollers
+
+**Tools**
+- Arduino IDE
+- KiCad
+- MATLAB
+
+## 📂 Featured Projects
+
+- IoT Based Floating Waste Collector
+- AI Voice Assistant using ESP32 and Raspberry Pi
+- IoT Based Smart Announcer
+- Visible Light Communication System
+
+## 🌐 Connect With Me
+
+- GitHub: https://github.com/Mugi925
+
+---
+⭐ Always Learning | Always Building | Always Improving
+
