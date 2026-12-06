@@ -33,12 +33,16 @@ I'm passionate about developing innovative electronics, embedded systems and int
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+
 ## 📂 Featured Projects
 
-- IoT Based Floating Waste Collector
-- AI Voice Assistant using ESP32 and Raspberry Pi
-- IoT Based Smart Announcer
-- Visible Light Communication System
+1. Smart Home Automation
+2. Power Controller Device for Fault Detection
+3. IoT Based Floating Waste Collector
+4. AI Voice Assistant using ESP32 and Raspberry Pi
+5. IoT Based Smart Announcer
+6. Visible Light Communication System
+
 
 ## 🌐 Connect With Me
 
